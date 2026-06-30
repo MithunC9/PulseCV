@@ -52,13 +52,26 @@ Click **Start Monitoring**, hold still in good lighting, and after a short
 calibration you'll see your live BPM and pulse waveform.
 
 > Prefer to run the two servers yourself?
+>
+> **macOS / Linux:**
 > ```bash
 > # backend
-> cd backend && python3 -m venv .venv && ./.venv/bin/pip install -r requirements.txt
-> ./.venv/bin/uvicorn main:app --port 8000
+> cd backend && python3 -m venv .venv && ./.venv/bin/python -m pip install -r requirements.txt
+> ./.venv/bin/python -m uvicorn main:app --port 8000
 > # frontend (second terminal)
 > cd frontend && npm install && npm run dev
 > ```
+>
+> **Windows (use Git Bash):**
+> ```bash
+> # backend
+> cd backend && python -m venv .venv && .venv/Scripts/python -m pip install -r requirements.txt
+> .venv/Scripts/python -m uvicorn main:app --port 8000
+> # frontend (second terminal)
+> cd frontend && npm install && npm run dev
+> ```
+> On Windows, `./run.sh` also works as long as you launch it from **Git Bash**
+> (not CMD or PowerShell).
 
 ---
 
